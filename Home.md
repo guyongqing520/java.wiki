@@ -1,1 +1,1 @@
-Welcome to the java wiki!
+1. java基础
